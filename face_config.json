@@ -1,0 +1,1327 @@
+{
+  "_meta": {
+    "schema": "petspa-face-config-v1",
+    "coordSpace": "normalized [0..1] on 1056x594 runtime canvas (origin top-left)",
+    "fields": {
+      "headBox": "[cx, cy, rx, ry] head ellipse center & radii",
+      "eyeL/eyeR": "[x, y] eye centers",
+      "eyeRad": "[rx, ry] eye ellipse radii",
+      "earL/earR": "[x, y] ear centers",
+      "earRad": "float ear radius",
+      "cheekL/cheekR": "[x, y, r] cheek petting zones",
+      "nose/chin/forehead": "[x, y, r] interaction zones",
+      "mouth": "[x, y] mouth center",
+      "headPoseRoiNorm": "[x0, y0, w, h] optical-flow atlas ROI",
+      "earPivL/earPivR": "[x, y] ear sway pivots",
+      "skullPivot": "[x, y, z] head rotation pivot",
+      "eyeLRad/eyeRRad": "[rx, ry] independent left/right eye ellipse radii",
+      "eyeLAng/eyeRAng": "float tilt angle in degrees (isotropic screen space: + tilts right side down, - tilts right side up)"
+    },
+    "count": 14,
+    "note": "14 pets (8 cats + 6 dogs) with per-eye oriented ellipse calibration; SPA removed."
+  },
+  "characters": {
+    "cat_ginger": {
+      "headBox": [
+        0.3778,
+        0.3771,
+        0.1406,
+        0.2014
+      ],
+      "eyeL": [
+        0.339,
+        0.347
+      ],
+      "eyeR": [
+        0.417,
+        0.349
+      ],
+      "eyeRad": [
+        0.021,
+        0.025
+      ],
+      "earL": [
+        0.3011,
+        0.2054
+      ],
+      "earR": [
+        0.4527,
+        0.2088
+      ],
+      "earRad": 0.0547,
+      "cheekL": [
+        0.318,
+        0.422,
+        0.0547
+      ],
+      "cheekR": [
+        0.44,
+        0.422,
+        0.0547
+      ],
+      "nose": [
+        0.3778,
+        0.404,
+        0.03
+      ],
+      "mouth": [
+        0.3778,
+        0.4343
+      ],
+      "chin": [
+        0.3778,
+        0.468,
+        0.072
+      ],
+      "forehead": [
+        0.3778,
+        0.285,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.18561,
+        0.10774,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.323,
+        0.2974
+      ],
+      "earPivR": [
+        0.454,
+        0.2974
+      ],
+      "skullPivot": [
+        0.4041,
+        0.4489,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        0.0,
+        0.0
+      ],
+      "calibrated": "benchmark_exact",
+      "eyeLRad": [
+        0.021,
+        0.025
+      ],
+      "eyeRRad": [
+        0.021,
+        0.025
+      ],
+      "eyeLAng": 6.0,
+      "eyeRAng": -6.0
+    },
+    "cat_ragdoll": {
+      "headBox": [
+        0.2915,
+        0.365,
+        0.125,
+        0.18
+      ],
+      "eyeL": [
+        0.246,
+        0.336
+      ],
+      "eyeR": [
+        0.337,
+        0.339
+      ],
+      "eyeRad": [
+        0.021,
+        0.024
+      ],
+      "earL": [
+        0.212,
+        0.175
+      ],
+      "earR": [
+        0.378,
+        0.175
+      ],
+      "earRad": 0.0446,
+      "cheekL": [
+        0.232,
+        0.41,
+        0.052
+      ],
+      "cheekR": [
+        0.358,
+        0.41,
+        0.052
+      ],
+      "nose": [
+        0.295,
+        0.41,
+        0.03
+      ],
+      "mouth": [
+        0.295,
+        0.44
+      ],
+      "chin": [
+        0.295,
+        0.478,
+        0.07
+      ],
+      "forehead": [
+        0.295,
+        0.285,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.12027,
+        0.06902,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.228,
+        0.218
+      ],
+      "earPivR": [
+        0.362,
+        0.218
+      ],
+      "skullPivot": [
+        0.2941,
+        0.434,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        -0.0629,
+        -0.0429
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.021,
+        0.024
+      ],
+      "eyeRRad": [
+        0.021,
+        0.024
+      ],
+      "eyeLAng": 6.0,
+      "eyeRAng": -5.0
+    },
+    "cat_tuxedo": {
+      "headBox": [
+        0.2975,
+        0.37,
+        0.126,
+        0.182
+      ],
+      "eyeL": [
+        0.254,
+        0.344
+      ],
+      "eyeR": [
+        0.341,
+        0.344
+      ],
+      "eyeRad": [
+        0.02,
+        0.026
+      ],
+      "earL": [
+        0.212,
+        0.175
+      ],
+      "earR": [
+        0.382,
+        0.178
+      ],
+      "earRad": 0.049,
+      "cheekL": [
+        0.235,
+        0.415,
+        0.052
+      ],
+      "cheekR": [
+        0.361,
+        0.415,
+        0.052
+      ],
+      "nose": [
+        0.298,
+        0.42,
+        0.03
+      ],
+      "mouth": [
+        0.298,
+        0.45
+      ],
+      "chin": [
+        0.298,
+        0.488,
+        0.07
+      ],
+      "forehead": [
+        0.298,
+        0.285,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.12595,
+        0.07407,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.228,
+        0.218
+      ],
+      "earPivR": [
+        0.366,
+        0.22
+      ],
+      "skullPivot": [
+        0.3,
+        0.4392,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        -0.064,
+        -0.0417
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.02,
+        0.026
+      ],
+      "eyeRRad": [
+        0.02,
+        0.026
+      ],
+      "eyeLAng": 2.0,
+      "eyeRAng": -2.0
+    },
+    "cat_calico": {
+      "headBox": [
+        0.326,
+        0.388,
+        0.126,
+        0.18
+      ],
+      "eyeL": [
+        0.281,
+        0.36
+      ],
+      "eyeR": [
+        0.371,
+        0.366
+      ],
+      "eyeRad": [
+        0.0205,
+        0.025
+      ],
+      "earL": [
+        0.238,
+        0.195
+      ],
+      "earR": [
+        0.41,
+        0.2
+      ],
+      "earRad": 0.049,
+      "cheekL": [
+        0.264,
+        0.428,
+        0.052
+      ],
+      "cheekR": [
+        0.39,
+        0.428,
+        0.052
+      ],
+      "nose": [
+        0.327,
+        0.432,
+        0.03
+      ],
+      "mouth": [
+        0.327,
+        0.46
+      ],
+      "chin": [
+        0.327,
+        0.495,
+        0.07
+      ],
+      "forehead": [
+        0.327,
+        0.3,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.15246,
+        0.09596,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.255,
+        0.238
+      ],
+      "earPivR": [
+        0.394,
+        0.242
+      ],
+      "skullPivot": [
+        0.3265,
+        0.4601,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        -0.0695,
+        -0.0198
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.021,
+        0.025
+      ],
+      "eyeRRad": [
+        0.02,
+        0.025
+      ],
+      "eyeLAng": 8.0,
+      "eyeRAng": -3.0
+    },
+    "cat_silver": {
+      "headBox": [
+        0.2975,
+        0.38,
+        0.125,
+        0.18
+      ],
+      "eyeL": [
+        0.255,
+        0.354
+      ],
+      "eyeR": [
+        0.34,
+        0.355
+      ],
+      "eyeRad": [
+        0.021,
+        0.024
+      ],
+      "earL": [
+        0.214,
+        0.19
+      ],
+      "earR": [
+        0.384,
+        0.19
+      ],
+      "earRad": 0.0475,
+      "cheekL": [
+        0.238,
+        0.424,
+        0.052
+      ],
+      "cheekR": [
+        0.36,
+        0.424,
+        0.052
+      ],
+      "nose": [
+        0.299,
+        0.428,
+        0.03
+      ],
+      "mouth": [
+        0.299,
+        0.458
+      ],
+      "chin": [
+        0.299,
+        0.49,
+        0.07
+      ],
+      "forehead": [
+        0.299,
+        0.29,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.12879,
+        0.08418,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.232,
+        0.23
+      ],
+      "earPivR": [
+        0.368,
+        0.23
+      ],
+      "skullPivot": [
+        0.3029,
+        0.4497,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        -0.0621,
+        -0.0352
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.021,
+        0.024
+      ],
+      "eyeRRad": [
+        0.021,
+        0.024
+      ],
+      "eyeLAng": 10.0,
+      "eyeRAng": -10.0
+    },
+    "cat_white": {
+      "headBox": [
+        0.289,
+        0.372,
+        0.128,
+        0.184
+      ],
+      "eyeL": [
+        0.242,
+        0.345
+      ],
+      "eyeR": [
+        0.336,
+        0.35
+      ],
+      "eyeRad": [
+        0.0205,
+        0.026
+      ],
+      "earL": [
+        0.2,
+        0.178
+      ],
+      "earR": [
+        0.378,
+        0.18
+      ],
+      "earRad": 0.0475,
+      "cheekL": [
+        0.225,
+        0.42,
+        0.052
+      ],
+      "cheekR": [
+        0.355,
+        0.42,
+        0.052
+      ],
+      "nose": [
+        0.29,
+        0.422,
+        0.03
+      ],
+      "mouth": [
+        0.29,
+        0.452
+      ],
+      "chin": [
+        0.29,
+        0.488,
+        0.07
+      ],
+      "forehead": [
+        0.29,
+        0.282,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.11648,
+        0.07407,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.218,
+        0.22
+      ],
+      "earPivR": [
+        0.36,
+        0.222
+      ],
+      "skullPivot": [
+        0.2912,
+        0.4392,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        -0.0518,
+        -0.0542
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.02,
+        0.026
+      ],
+      "eyeRRad": [
+        0.021,
+        0.026
+      ],
+      "eyeLAng": 4.0,
+      "eyeRAng": -4.0
+    },
+    "cat_siamese": {
+      "headBox": [
+        0.2865,
+        0.396,
+        0.125,
+        0.18
+      ],
+      "eyeL": [
+        0.241,
+        0.365
+      ],
+      "eyeR": [
+        0.332,
+        0.371
+      ],
+      "eyeRad": [
+        0.021,
+        0.024
+      ],
+      "earL": [
+        0.212,
+        0.205
+      ],
+      "earR": [
+        0.382,
+        0.205
+      ],
+      "earRad": 0.0446,
+      "cheekL": [
+        0.235,
+        0.432,
+        0.052
+      ],
+      "cheekR": [
+        0.355,
+        0.432,
+        0.052
+      ],
+      "nose": [
+        0.295,
+        0.435,
+        0.03
+      ],
+      "mouth": [
+        0.295,
+        0.466
+      ],
+      "chin": [
+        0.295,
+        0.502,
+        0.07
+      ],
+      "forehead": [
+        0.295,
+        0.3,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.12027,
+        0.10101,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.228,
+        0.246
+      ],
+      "earPivR": [
+        0.366,
+        0.246
+      ],
+      "skullPivot": [
+        0.2941,
+        0.4654,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        -0.0639,
+        -0.04
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.021,
+        0.024
+      ],
+      "eyeRRad": [
+        0.021,
+        0.024
+      ],
+      "eyeLAng": 10.0,
+      "eyeRAng": -8.0
+    },
+    "cat_black": {
+      "headBox": [
+        0.298,
+        0.39,
+        0.124,
+        0.178
+      ],
+      "eyeL": [
+        0.252,
+        0.354
+      ],
+      "eyeR": [
+        0.344,
+        0.364
+      ],
+      "eyeRad": [
+        0.021,
+        0.024
+      ],
+      "earL": [
+        0.22,
+        0.198
+      ],
+      "earR": [
+        0.386,
+        0.202
+      ],
+      "earRad": 0.0446,
+      "cheekL": [
+        0.242,
+        0.428,
+        0.052
+      ],
+      "cheekR": [
+        0.364,
+        0.428,
+        0.052
+      ],
+      "nose": [
+        0.303,
+        0.428,
+        0.03
+      ],
+      "mouth": [
+        0.303,
+        0.458
+      ],
+      "chin": [
+        0.303,
+        0.492,
+        0.07
+      ],
+      "forehead": [
+        0.303,
+        0.3,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.12595,
+        0.09596,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.236,
+        0.24
+      ],
+      "earPivR": [
+        0.37,
+        0.242
+      ],
+      "skullPivot": [
+        0.3,
+        0.4601,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        -0.077,
+        -0.0253
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.021,
+        0.024
+      ],
+      "eyeRRad": [
+        0.021,
+        0.024
+      ],
+      "eyeLAng": 11.0,
+      "eyeRAng": -8.0
+    },
+    "dog_shiba": {
+      "headBox": [
+        0.3395,
+        0.35,
+        0.118,
+        0.182
+      ],
+      "eyeL": [
+        0.302,
+        0.303
+      ],
+      "eyeR": [
+        0.377,
+        0.313
+      ],
+      "eyeRad": [
+        0.017,
+        0.015
+      ],
+      "earL": [
+        0.268,
+        0.145
+      ],
+      "earR": [
+        0.422,
+        0.145
+      ],
+      "earRad": 0.0418,
+      "cheekL": [
+        0.284,
+        0.388,
+        0.054
+      ],
+      "cheekR": [
+        0.402,
+        0.388,
+        0.054
+      ],
+      "nose": [
+        0.343,
+        0.388,
+        0.032
+      ],
+      "mouth": [
+        0.343,
+        0.438
+      ],
+      "chin": [
+        0.343,
+        0.488,
+        0.072
+      ],
+      "forehead": [
+        0.343,
+        0.245,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.16667,
+        0.04209,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.282,
+        0.195
+      ],
+      "earPivR": [
+        0.408,
+        0.195
+      ],
+      "skullPivot": [
+        0.3412,
+        0.4078,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        -0.0358,
+        -0.0575
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.017,
+        0.015
+      ],
+      "eyeRRad": [
+        0.017,
+        0.015
+      ],
+      "eyeLAng": 12.0,
+      "eyeRAng": -8.0
+    },
+    "dog_golden": {
+      "headBox": [
+        0.3525,
+        0.305,
+        0.128,
+        0.188
+      ],
+      "eyeL": [
+        0.312,
+        0.244
+      ],
+      "eyeR": [
+        0.393,
+        0.249
+      ],
+      "eyeRad": [
+        0.016,
+        0.014
+      ],
+      "earL": [
+        0.262,
+        0.188
+      ],
+      "earR": [
+        0.44,
+        0.188
+      ],
+      "earRad": 0.0446,
+      "cheekL": [
+        0.288,
+        0.342,
+        0.056
+      ],
+      "cheekR": [
+        0.416,
+        0.342,
+        0.056
+      ],
+      "nose": [
+        0.352,
+        0.348,
+        0.034
+      ],
+      "mouth": [
+        0.352,
+        0.402
+      ],
+      "chin": [
+        0.352,
+        0.448,
+        0.072
+      ],
+      "forehead": [
+        0.352,
+        0.188,
+        0.07
+      ],
+      "headPoseRoiNorm": [
+        0.17898,
+        0.00168,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.278,
+        0.165
+      ],
+      "earPivR": [
+        0.424,
+        0.165
+      ],
+      "skullPivot": [
+        0.3529,
+        0.366,
+        0.44
+      ],
+      "earsInFront": true,
+      "appliedShift": [
+        -0.0341,
+        -0.0829
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.016,
+        0.014
+      ],
+      "eyeRRad": [
+        0.016,
+        0.014
+      ],
+      "eyeLAng": 5.0,
+      "eyeRAng": -4.0
+    },
+    "dog_corgi": {
+      "headBox": [
+        0.3365,
+        0.382,
+        0.122,
+        0.182
+      ],
+      "eyeL": [
+        0.296,
+        0.336
+      ],
+      "eyeR": [
+        0.377,
+        0.344
+      ],
+      "eyeRad": [
+        0.0165,
+        0.017
+      ],
+      "earL": [
+        0.245,
+        0.175
+      ],
+      "earR": [
+        0.435,
+        0.182
+      ],
+      "earRad": 0.0454,
+      "cheekL": [
+        0.28,
+        0.418,
+        0.054
+      ],
+      "cheekR": [
+        0.398,
+        0.418,
+        0.054
+      ],
+      "nose": [
+        0.339,
+        0.422,
+        0.032
+      ],
+      "mouth": [
+        0.339,
+        0.478
+      ],
+      "chin": [
+        0.339,
+        0.515,
+        0.072
+      ],
+      "forehead": [
+        0.339,
+        0.275,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.16383,
+        0.07912,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.266,
+        0.225
+      ],
+      "earPivR": [
+        0.414,
+        0.23
+      ],
+      "skullPivot": [
+        0.3382,
+        0.4444,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        -0.0483,
+        -0.0534
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.016,
+        0.017
+      ],
+      "eyeRRad": [
+        0.017,
+        0.017
+      ],
+      "eyeLAng": 5.0,
+      "eyeRAng": -5.0
+    },
+    "dog_samoyed": {
+      "headBox": [
+        0.339,
+        0.345,
+        0.12,
+        0.182
+      ],
+      "eyeL": [
+        0.303,
+        0.306
+      ],
+      "eyeR": [
+        0.375,
+        0.311
+      ],
+      "eyeRad": [
+        0.015,
+        0.013
+      ],
+      "earL": [
+        0.268,
+        0.145
+      ],
+      "earR": [
+        0.415,
+        0.145
+      ],
+      "earRad": 0.0396,
+      "cheekL": [
+        0.285,
+        0.382,
+        0.054
+      ],
+      "cheekR": [
+        0.397,
+        0.382,
+        0.054
+      ],
+      "nose": [
+        0.341,
+        0.385,
+        0.032
+      ],
+      "mouth": [
+        0.341,
+        0.432
+      ],
+      "chin": [
+        0.341,
+        0.472,
+        0.072
+      ],
+      "forehead": [
+        0.341,
+        0.245,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.16667,
+        0.04209,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.282,
+        0.195
+      ],
+      "earPivR": [
+        0.4,
+        0.195
+      ],
+      "skullPivot": [
+        0.3412,
+        0.4078,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        -0.0368,
+        -0.059
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.015,
+        0.013
+      ],
+      "eyeRRad": [
+        0.015,
+        0.013
+      ],
+      "eyeLAng": 6.0,
+      "eyeRAng": -6.0
+    },
+    "dog_husky": {
+      "headBox": [
+        0.3435,
+        0.355,
+        0.118,
+        0.186
+      ],
+      "eyeL": [
+        0.306,
+        0.317
+      ],
+      "eyeR": [
+        0.381,
+        0.32
+      ],
+      "eyeRad": [
+        0.016,
+        0.014
+      ],
+      "earL": [
+        0.285,
+        0.142
+      ],
+      "earR": [
+        0.415,
+        0.142
+      ],
+      "earRad": 0.0396,
+      "cheekL": [
+        0.29,
+        0.395,
+        0.054
+      ],
+      "cheekR": [
+        0.404,
+        0.395,
+        0.054
+      ],
+      "nose": [
+        0.347,
+        0.408,
+        0.032
+      ],
+      "mouth": [
+        0.347,
+        0.452
+      ],
+      "chin": [
+        0.347,
+        0.49,
+        0.072
+      ],
+      "forehead": [
+        0.347,
+        0.245,
+        0.068
+      ],
+      "headPoseRoiNorm": [
+        0.17235,
+        0.04882,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.296,
+        0.195
+      ],
+      "earPivR": [
+        0.404,
+        0.195
+      ],
+      "skullPivot": [
+        0.3471,
+        0.4131,
+        0.44
+      ],
+      "earsInFront": false,
+      "appliedShift": [
+        -0.0349,
+        -0.0793
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.016,
+        0.014
+      ],
+      "eyeRRad": [
+        0.016,
+        0.014
+      ],
+      "eyeLAng": 12.0,
+      "eyeRAng": -11.0
+    },
+    "dog_choco": {
+      "headBox": [
+        0.362,
+        0.335,
+        0.128,
+        0.188
+      ],
+      "eyeL": [
+        0.326,
+        0.264
+      ],
+      "eyeR": [
+        0.398,
+        0.269
+      ],
+      "eyeRad": [
+        0.016,
+        0.013
+      ],
+      "earL": [
+        0.268,
+        0.235
+      ],
+      "earR": [
+        0.452,
+        0.235
+      ],
+      "earRad": 0.0432,
+      "cheekL": [
+        0.3,
+        0.375,
+        0.056
+      ],
+      "cheekR": [
+        0.424,
+        0.375,
+        0.056
+      ],
+      "nose": [
+        0.362,
+        0.382,
+        0.034
+      ],
+      "mouth": [
+        0.362,
+        0.432
+      ],
+      "chin": [
+        0.362,
+        0.472,
+        0.072
+      ],
+      "forehead": [
+        0.362,
+        0.215,
+        0.07
+      ],
+      "headPoseRoiNorm": [
+        0.1875,
+        0.02694,
+        0.34848,
+        0.55219
+      ],
+      "earPivL": [
+        0.285,
+        0.205
+      ],
+      "earPivR": [
+        0.435,
+        0.205
+      ],
+      "skullPivot": [
+        0.3618,
+        0.3922,
+        0.44
+      ],
+      "earsInFront": true,
+      "appliedShift": [
+        -0.0322,
+        -0.0702
+      ],
+      "calibrated": "visual_per_pet_v1",
+      "eyeLRad": [
+        0.016,
+        0.013
+      ],
+      "eyeRRad": [
+        0.016,
+        0.013
+      ],
+      "eyeLAng": 10.0,
+      "eyeRAng": -6.0
+    }
+  }
+}
